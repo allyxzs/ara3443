@@ -1,0 +1,10 @@
+name: ara3443
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fruit Trees Soil Mixer — mixes soil for young fruit trees by volume: compost, drainage material, base soil and cost (ARA 3443, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3443:
+    main: src/main.cr
