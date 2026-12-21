@@ -1,0 +1,33 @@
+{
+ "n": 3443,
+ "name": "Fruit Trees Soil Mixer",
+ "function": "mixes soil for young fruit trees by volume: compost, drainage material, base soil and cost",
+ "palette": "#65a30d",
+ "layout": "grid",
+ "port": 34430,
+ "defaults": [
+  60.0,
+  30.0,
+  20.0,
+  0.8
+ ],
+ "result": [
+  18.0,
+  12.0,
+  30.0,
+  48.0
+ ],
+ "inputs": [
+  "Total mix (litres)",
+  "Compost (%)",
+  "Drainage material (%)",
+  "Cost per litre"
+ ],
+ "outputs": [
+  "Compost (litres)",
+  "Drainage material (litres)",
+  "Base soil (litres)",
+  "Mix cost"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"42\" r=\"30\" fill=\"#65a30d\" opacity=\".9\"/><path d=\"M60 66 V106 M60 84 L40 68 M60 78 L82 62\" stroke=\"#65a30d\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
